@@ -1,4 +1,7 @@
 local-config.json
 .vercel
 .env*
+node_modules
+.DS_Store
+.impeccable/hook.cache.json
 

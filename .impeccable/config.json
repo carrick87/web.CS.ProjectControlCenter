@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-27T03:45:18.141Z",
+        "reason": "Existing Project Control Center UI already uses soft brand-tinted elevation shadows; share-link change does not introduce new glow aesthetics"
+      }
+    ]
+  }
+}
